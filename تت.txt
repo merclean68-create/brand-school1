@@ -1,0 +1,8 @@
+<footer>
+  <p>© 2025 Brand School. جميع الحقوق محفوظة.</p>
+  <p>تواصل معنا:</p>
+  <ul>
+    <li><a href="https://www.facebook.com/XxmerxX1/about" target="_blank">Facebook</a></li>
+    <li><a href="mailto:merclean68@gmail.com">Email</a></li>
+  </ul>
+</footer>

@@ -1,0 +1,20 @@
+brandschool/
+│
+├── index.html          ← الصفحة الموحدة لاختيار اللغة أو التوجيه التلقائي
+├── index-en.html       ← الصفحة الرئيسية بالإنجليزية
+├── about-en.html
+├── services-en.html
+├── brands-en.html
+├── contact-en.html
+├── index-fr.html       ← الصفحة الرئيسية بالفرنسية
+├── about-fr.html
+├── services-fr.html
+├── brands-fr.html
+├── contact-fr.html
+├── index-ar.html       ← الصفحة الرئيسية بالعربية
+├── about-ar.html
+├── services-ar.html
+├── brands-ar.html
+├── contact-ar.html
+├── style.css           ← تصميم الموقع موحد
+└── images/             ← جميع الصور (لوغو، صور صفحات)

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand School – Élever les marques avec style</title>
+<meta name="description" content="Découvrez Brand School – Nous élevons les marques avec un design innovant et des stratégies puissantes.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Brand School</h1>
+<nav>
+<a href="index-fr.html">Accueil</a>
+<a href="about-fr.html">À propos</a>
+<a href="services-fr.html">Services</a>
+<a href="brands-fr.html">Marques</a>
+<a href="contact-fr.html">Contact</a>
+<a href="index-en.html">English</a>
+<a href="index-ar.html">العربية</a>
+</nav>
+</header>
+<main>
+<h2>Bienvenue à Brand School</h2>
+<p>Nous élevons les marques avec un design innovant et des stratégies marketing puissantes.</p>
+</main>
+<footer>
+<p>© 2025 Brand School. Tous droits réservés.</p>
+</footer>
+</body>
+</html>
